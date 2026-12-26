@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf4f0;
+    color: #26352f;
+}
+
+/* Header */
+header {
+    background: #123b35;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main section */
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* Input section */
+.input-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #164d3b;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+/* Button */
+button {
+    background: #16845b;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    margin-top: 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #106644;
+}
+
+/* Dashboard */
+.results {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.results h2 {
+    grid-column: 1 / -1;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+.card h3 {
+    color: #40574b;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #16845b;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.recommendation {
+    grid-column: 1 / -1;
+}
+
+/* Footer */
+footer {
+    background: #123b35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Mobile screen */
+@media (max-width: 600px) {
+    main {
+        width: 92%;
+    }
+
+    .results {
+        grid-template-columns: 1fr;
+    }
+
+    .results h2,
+    .recommendation {
+        grid-column: 1;
+    }
+}

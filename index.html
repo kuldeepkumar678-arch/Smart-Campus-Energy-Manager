@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Campus Energy Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>☀ Smart Campus Energy Manager</h1>
+        <p>Predict Energy Demand & Optimize Solar Usage</p>
+    </header>
+
+    <main>
+
+        <section class="input-section">
+            <h2>Enter Energy Details</h2>
+
+            <label>Day 1 Usage (kWh)</label>
+            <input type="number" id="day1" value="20">
+
+            <label>Day 2 Usage (kWh)</label>
+            <input type="number" id="day2" value="22">
+
+            <label>Day 3 Usage (kWh)</label>
+            <input type="number" id="day3" value="24">
+
+            <label>Available Solar Energy (kWh)</label>
+            <input type="number" id="solar" value="15">
+
+            <label>Electricity Tariff (₹/kWh)</label>
+            <input type="number" id="tariff" value="8">
+
+            <button onclick="calculateEnergy()">
+                Predict & Optimize
+            </button>
+        </section>
+
+        <section class="results">
+
+            <h2>Energy Management Dashboard</h2>
+
+            <div class="card">
+                <h3>Predicted Demand</h3>
+                <p id="demand">-- kWh</p>
+            </div>
+
+            <div class="card">
+                <h3>Solar Energy Used</h3>
+                <p id="solarUsed">-- kWh</p>
+            </div>
+
+            <div class="card">
+                <h3>Grid Electricity</h3>
+                <p id="grid">-- kWh</p>
+            </div>
+
+            <div class="card">
+                <h3>Solar Utilisation</h3>
+                <p id="utilisation">-- %</p>
+            </div>
+
+            <div class="card">
+                <h3>Estimated Savings</h3>
+                <p id="savings">₹ --</p>
+            </div>
+
+            <div class="card recommendation">
+                <h3>System Recommendation</h3>
+                <p id="recommendation">
+                    Enter values to get recommendations.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Smart Campus Energy Manager | Hackathon Project
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
